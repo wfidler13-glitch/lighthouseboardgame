@@ -1,0 +1,290 @@
+/* --- COLOR PALETTE ---
+   Primary Dark: #1E2C3D (Deep Blue/Teal)
+   Primary Accent: #C4272D (Bright Red)
+   Background: #F7F7F7 (Off-White)
+   Secondary Accent: #39798A (Teal Blue)
+*/
+
+/* --- BASE STYLES & TYPOGRAPHY --- */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    color: #1E2C3D;
+    background-color: #F7F7F7;
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.section {
+    padding: 80px 0;
+    text-align: center;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    color: #1E2C3D;
+}
+
+.section-title {
+    font-size: 2.5em;
+    margin-bottom: 40px;
+    color: #C4272D;
+    border-bottom: 3px solid #39798A;
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.section-text {
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+    font-size: 1.1em;
+}
+
+/* --- CTA BUTTON STYLE --- */
+.cta-button {
+    display: inline-block;
+    background-color: #C4272D;
+    color: #F7F7F7;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 1.1em;
+    border-radius: 5px;
+    transition: background-color 0.3s, transform 0.1s;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border: none;
+    cursor: pointer;
+}
+
+.cta-button:hover {
+    background-color: #39798A;
+    transform: translateY(-2px);
+}
+
+/* --- 1. HERO SECTION STYLING --- */
+.hero-section {
+    background-image: url('images/DALL·E 2025-09-26 10.04.11 - A widescreen, handcrafted...jpg');
+    background-size: cover;
+    background-position: center center;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+}
+
+/* Dark overlay to ensure text visibility */
+.hero-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 10;
+    color: #F7F7F7; /* White text for contrast on background image */
+    padding: 20px;
+    max-width: 90%;
+}
+
+.game-logo {
+    max-width: 650px;
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+    filter: drop-shadow(0 0 10px rgba(0, 0, 0, 0.8)); /* Drop shadow to lift the logo */
+}
+
+.tagline {
+    font-family: 'Open Sans', sans-serif;
+    font-size: 1.8em;
+    font-weight: 400;
+    margin-bottom: 40px;
+    color: #F7F7F7;
+}
+
+.game-info-box {
+    margin-bottom: 50px;
+    font-size: 1.2em;
+    font-weight: 700;
+    padding: 10px 0;
+    background: rgba(30, 44, 61, 0.7); /* Translucent dark blue background */
+    display: inline-block;
+    padding: 10px 30px;
+    border-radius: 5px;
+}
+
+.game-info-box span {
+    margin: 0 15px;
+}
+
+/* --- 3. FEATURE SECTIONS STYLING --- */
+.features-section {
+    background-color: #F7F7F7;
+    padding: 100px 0;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 80px;
+    text-align: left;
+}
+
+.feature-item:last-child {
+    margin-bottom: 0;
+}
+
+.feature-item.reverse {
+    flex-direction: row-reverse;
+    text-align: right;
+}
+
+.feature-image {
+    width: 45%;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    object-fit: cover;
+}
+
+.feature-text {
+    width: 55%;
+    padding: 0 50px;
+}
+
+.feature-text h3 {
+    font-size: 2em;
+    color: #C4272D;
+}
+
+.feature-text p {
+    font-size: 1.1em;
+}
+
+.small-ship-img {
+    max-width: 300px; /* Adjust size for the smaller ship art */
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* --- 4. SIGNUP SECTION STYLING --- */
+.signup-section {
+    background-color: #1E2C3D;
+    color: #F7F7F7;
+    padding: 80px 0 50px 0;
+}
+
+.signup-section .section-title {
+    color: #F7F7F7;
+    border-bottom-color: #C4272D;
+}
+
+.signup-section .section-text {
+    color: #cccccc;
+}
+
+.email-form {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 50px;
+}
+
+.email-form input[type="email"] {
+    padding: 15px 20px;
+    font-size: 1em;
+    border: 2px solid #39798A;
+    border-radius: 5px;
+    width: 300px;
+    max-width: 100%;
+    color: #1E2C3D;
+}
+
+.email-form .submit-button {
+    /* Uses .cta-button style, no need for extra properties unless overriding */
+}
+
+.copyright {
+    margin-top: 30px;
+    font-size: 0.9em;
+    color: #999;
+}
+
+/* --- MOBILE RESPONSIVENESS --- */
+@media (max-width: 900px) {
+    .feature-item,
+    .feature-item.reverse {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .feature-image,
+    .feature-text {
+        width: 100%;
+        padding: 0;
+        margin-bottom: 30px;
+    }
+    
+    .feature-item.reverse .feature-text {
+        order: 1; /* Move text above image in mobile */
+    }
+
+    .small-ship-img {
+        max-width: 80%;
+    }
+}
+
+@media (max-width: 600px) {
+    .section-title {
+        font-size: 2em;
+    }
+    
+    .hero-section {
+        height: auto;
+        padding: 100px 20px;
+    }
+
+    .game-logo {
+        max-width: 90%;
+    }
+
+    .tagline {
+        font-size: 1.4em;
+    }
+
+    .game-info-box span {
+        display: block;
+        margin: 5px 0;
+    }
+
+    .email-form {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .email-form input[type="email"],
+    .email-form .submit-button {
+        width: 90%;
+    }
+}
